@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Birthday Date · 生日约会邀请</title>
+<style>
+:root{--cream:#f7f1e8;--paper:#fffdf9;--ink:#59483f;--muted:#9a8273;--rose:#c98f86;--line:#eaded1}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Noto Serif SC','Songti SC',serif;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
+.wrap{width:min(100%,520px);background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 18px 55px #745d4d18}
+.hero{padding:36px 28px 28px;text-align:center;background:linear-gradient(145deg,#f5e8dc,#fbf5ed 60%,#efe2d8);position:relative}
+.eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:3px;color:var(--muted)}h1{font-size:clamp(36px,9vw,52px);font-weight:400;line-height:1.08;margin:15px 0 8px;color:#6b5148}.cn{font-size:19px;letter-spacing:4px;margin:0;color:#8b6d60}.sub{font-style:italic;color:#927a6c;font-size:14px;margin-top:15px}.flower{font-size:24px;margin-top:20px;color:var(--rose)}
+.content{padding:28px clamp(22px,7vw,38px) 34px}.intro{text-align:center;font-size:15px;line-height:1.9;color:#806c60;margin:0 auto 24px;max-width:370px}.details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 25px}.item{display:grid;grid-template-columns:100px 1fr;gap:10px;padding:13px 2px;border-bottom:1px dashed #eee3d9;align-items:center}.item:last-child{border:0}.key{font:10px Arial,sans-serif;letter-spacing:1.7px;color:#a38b7d}.value{font:15px Arial,'Noto Sans SC',sans-serif;color:#604e44}.note{font-size:12px;color:#a18b7d;margin-top:4px}.question{text-align:center;font-size:22px;font-style:italic;margin:25px 0 6px}.question-cn{text-align:center;font-size:14px;color:#8e776a;margin:0 0 18px}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.btn{border:1px solid #c99b91;border-radius:30px;padding:12px 19px;background:#c98f86;color:white;font:13px Arial,'Noto Sans SC',sans-serif;cursor:pointer;transition:.2s}.btn.alt{background:transparent;color:#9b746b}.btn:hover{transform:translateY(-2px);filter:brightness(.97)}#reply{min-height:25px;text-align:center;color:#9a6e65;font-size:13px;margin:15px 0 0}.venue-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 8px}.venue{appearance:none;text-align:center;border:1px solid #ead8ce;border-radius:17px;padding:18px 10px 15px;background:#fbf6f0;color:#654f45;cursor:pointer;transition:.2s;font-family:Arial,'Noto Sans SC',sans-serif}.venue strong{display:block;font-family:Georgia,serif;font-size:19px;font-weight:400;margin:9px 0 6px}.venue-no{font-size:9px;letter-spacing:1.6px;color:#ad9182}.venue-cn{display:block;font-size:11px;color:#927b6e}.pick{display:inline-block;margin-top:13px;border:1px solid #d7b7aa;border-radius:20px;padding:6px 10px;font-size:10px;color:#9b746b}.venue.selected{background:#f0e1d8;border:1.5px solid #bd887e;box-shadow:0 0 0 3px #bd887e18}.venue.selected .pick{background:#c98f86;color:white;border-color:#c98f86}.footer{text-align:center;font-size:11px;letter-spacing:1.5px;color:#aa9385;padding:0 20px 25px}.tiny{font-size:11px;color:#b19c8e;text-align:center;margin-top:18px;line-height:1.7}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">A LITTLE CELEBRATION FOR YOU</div>
+    <h1>Birthday Date</h1>
+    <p class="cn">生日约会邀请函</p>
+    <div class="sub">A lovely day, made a little more special with you.</div>
+    <div class="flower">✿　♡　✿</div>
+  </header>
+  <section class="content">
+    <p class="intro">亲爱的，想把这一天留给你。<br>一起吃一顿喜欢的晚餐，分享一点甜蜜，<br>再创造一段只属于我们的生日回忆。<br><span style="font-style:italic">I'd love to celebrate you and make another sweet memory together.</span></p>
+    <div class="details">
+      <div class="item"><div class="key">DATE · 日期</div><div><div class="value">1 January 2027 · 2027年1月1日</div><div class="note">A day just for us</div></div></div>
+      <div class="item"><div class="key">TIME · 时间</div><div><div class="value">7:00 PM · 晚上7点</div><div class="note">Please keep this little moment free</div></div></div>
+      <div class="item"><div class="key">PLACE · 地点</div><div><div class="value">由你来选今晚的餐厅 ♡</div><div class="note">You get to choose where we celebrate</div></div></div>
+      <div class="item"><div class="key">DRESS CODE</div><div><div class="value">穿得漂漂亮亮就好 ♡</div><div class="note">Your smile is the perfect outfit.</div></div></div>
+    </div>
+    <p class="question">Choose our birthday dinner spot</p>
+    <p class="question-cn">这次换你来决定，我们去哪里庆祝吧 ♡</p>
+    <div class="venue-options">
+      <button class="venue" type="button" onclick="chooseVenue('Bacio Italian', this)">
+        <span class="venue-no">OPTION 01</span><strong>Bacio Italian</strong>
+        <span class="venue-cn">意式浪漫晚餐</span><span class="pick">Choose this ♡</span>
+      </button>
+      <button class="venue" type="button" onclick="chooseVenue('Ferria KL', this)">
+        <span class="venue-no">OPTION 02</span><strong>Ferria KL</strong>
+        <span class="venue-cn">另一种约会氛围</span><span class="pick">Choose this ♡</span>
+      </button>
+    </div>
+    <p class="question" style="font-size:19px;margin-top:27px">Will you be my birthday date?</p>
+    <p class="question-cn">愿意和我一起度过这个特别的日子吗？</p>
+    <div class="actions">
+      <button class="btn" onclick="reply('yes')">Yes, gladly! ♡</button>
+      <button class="btn alt" onclick="reply('maybe')">Let me check 💌</button>
+    </div>
+    <p id="reply" aria-live="polite"></p>
+    <div class="tiny">P.S. 不需要准备什么，只要带上你的笑容就好。<br>All my love, always.</div>
+  </section>
+  <footer class="footer">MADE WITH LOVE · JUST FOR YOU</footer>
+</main>
+<script>
+let selectedVenue = '';
+function chooseVenue(name, button){
+  selectedVenue = name;
+  document.querySelectorAll('.venue').forEach(el=>el.classList.remove('selected'));
+  button.classList.add('selected');
+  document.getElementById('reply').textContent = '你选了 ' + name + '！好期待我们的生日晚餐 ♡';
+}
+function reply(choice){
+  const el=document.getElementById('reply');
+  if(choice==='yes'){
+    el.textContent = selectedVenue ? 'Yay! 约定好了！' + selectedVenue + '，2027年1月1日晚上7点见！♡' : 'Yay! 约定好了！记得先选一家餐厅哦 ♡';
+  } else {
+    el.textContent='没关系，慢慢确认～选好餐厅再告诉我，我会期待你的回复 💌';
+  }
+}
+</script>
+</body></html>
